@@ -1,0 +1,10 @@
+Login successful: minniemouse
+Purchase: Invoice for Minnie Mouse
+Event: Metallica M72 World Tour
+Tickets: 2 x General
+Total: $1,800.00
+Date: 2025-10-21T20:31:04.443827300
+Admin inquired event by ID: 10
+Admin inquired event by ID: 117
+Admin inquired event by name: UTEP Football 1
+Program exiting by user command.
